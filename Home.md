@@ -56,7 +56,7 @@ Planning slice: **30–60 minutes**. Acceptance: a reviewer can follow the resul
 
 - [#13: Ecosystem P0: Track AES, AEMS, repo_template, and Atarix Project Zero integration](https://github.com/dlworrell/P0/issues/13) — retain this issue and its acceptance criteria.
 
-Legacy P0 #1–12 describe ATARIX migration work. Reconcile their owning repository and preserve the redirect/history; they are not new P0 product features.
+The twelve legacy ATARIX Project Zero issues have moved to their owning repository; the preserved mapping is recorded below. P0 charter and fixture acceptance remain open.
 
 ## Coordination and updates
 
@@ -65,3 +65,28 @@ Update this record after a verified source change, not merely after a chat claim
 Donovan reviews/approves from iOS. Agents produce verified commits and complete authorized merges. No desktop, Working Copy or second signing pass is a dependency for agent-created work.
 
 PM method: the requested Dropbox Senior Project Manager prompt, applied to the repository's actual stack and source. Its website-specific framework examples are not imposed on these projects.
+
+
+<!-- pm-ownership:start -->
+## ATARIX issue ownership correction — October 25, 2026
+
+All twelve ATARIX-specific Project Zero issues previously filed under P0 have been transferred into ATARIX. Original URLs redirect, issue history and labels are preserved, and GitHub updated cross-references. Their acceptance work remains open; the transfer itself does not complete the inventory, migration or architecture.
+
+| Original P0 issue | Owning ATARIX issue |
+|---|---|
+| [P0 #1](https://github.com/dlworrell/P0/issues/1) | [ATARIX #68](https://github.com/dlworrell/atarix/issues/68) |
+| [P0 #2](https://github.com/dlworrell/P0/issues/2) | [ATARIX #69](https://github.com/dlworrell/atarix/issues/69) |
+| [P0 #3](https://github.com/dlworrell/P0/issues/3) | [ATARIX #70](https://github.com/dlworrell/atarix/issues/70) |
+| [P0 #4](https://github.com/dlworrell/P0/issues/4) | [ATARIX #71](https://github.com/dlworrell/atarix/issues/71) |
+| [P0 #5](https://github.com/dlworrell/P0/issues/5) | [ATARIX #72](https://github.com/dlworrell/atarix/issues/72) |
+| [P0 #6](https://github.com/dlworrell/P0/issues/6) | [ATARIX #73](https://github.com/dlworrell/atarix/issues/73) |
+| [P0 #7](https://github.com/dlworrell/P0/issues/7) | [ATARIX #74](https://github.com/dlworrell/atarix/issues/74) |
+| [P0 #8](https://github.com/dlworrell/P0/issues/8) | [ATARIX #75](https://github.com/dlworrell/atarix/issues/75) |
+| [P0 #9](https://github.com/dlworrell/P0/issues/9) | [ATARIX #77](https://github.com/dlworrell/atarix/issues/77) |
+| [P0 #10](https://github.com/dlworrell/P0/issues/10) | [ATARIX #78](https://github.com/dlworrell/atarix/issues/78) |
+| [P0 #11](https://github.com/dlworrell/P0/issues/11) | [ATARIX #79](https://github.com/dlworrell/atarix/issues/79) |
+| [P0 #12](https://github.com/dlworrell/P0/issues/12) | [ATARIX #80](https://github.com/dlworrell/atarix/issues/80) |
+
+P0 retains its cross-repository integration issue [#13](https://github.com/dlworrell/P0/issues/13) and its own purpose/foundation work [#15](https://github.com/dlworrell/P0/issues/15). ATARIX's cleanup coordination remains [#36](https://github.com/dlworrell/atarix/issues/36), with the local execution board at [#65](https://github.com/dlworrell/atarix/issues/65).
+
+<!-- pm-ownership:end -->
